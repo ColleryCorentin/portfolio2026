@@ -141,7 +141,7 @@ export const projects = [
     picture: "/images/project1.png",
     title: "Denouart",
     description:
-        "Site vitrine statique pour la peintre Lucile Denoual, refait d’un fichier HTML unique vers Next.js 16, TypeScript et Tailwind 4. Résultat : un site responsive avec galerie, lightbox, atelier et contact, qui se met à jour depuis un seul fichier de données et s’héberge gratuitement.",
+        "Site vitrine statique pour la peintre Lucile Denoual",
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
     liveUrl: "https://denouart.vercel.app/",
     repoUrl: "https://github.com/ColleryCorentin/denouart",
