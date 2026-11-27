@@ -4,8 +4,9 @@ import {
   CardContent,
   CardFooter,
   CardHeader,
-  CardTitle,
+  CardTitle
 } from "@/components/ui/card";
+import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import { GithubIcon } from "@/components/icons";
 import { PhotoPlaceholder } from "@/components/photo-placeholder";
@@ -22,15 +23,17 @@ export function Projects() {
       <div className="mt-8 grid gap-6 sm:grid-cols-2">
         {projects.map((project) => (
           <Card key={project.title} className="flex flex-col justify-between">
-            {/*
-              Aperçu : remplacez ce placeholder par
-              <Image src="/projects/mon-projet.jpg" alt={project.title} width={640} height={360} className="aspect-video w-full object-cover" />
-              une fois vos captures ajoutées dans /public/projects
-            */}
-            <div className="px-(--card-spacing) pt-(--card-spacing)">
-              <PhotoPlaceholder label="Aperçu du projet" className="aspect-video w-full" />
-            </div>
-
+              {project.picture ? (
+                  <Image
+                      src={project.picture}
+                      alt={`Aperçu du projet ${project.title}`}
+                      width={640}
+                      height={360}
+                      className="aspect-video w-full object-cover"
+                  />
+              ) : (
+                  <PhotoPlaceholder label="Aperçu du projet" className="aspect-video w-full" />
+              )}
             <CardHeader>
               <CardTitle>{project.title}</CardTitle>
             </CardHeader>

@@ -123,5 +123,5 @@ async function fetchStravaSummaryUncached(): Promise<StravaSummary | null> {
 export const getStravaSummary = unstable_cache(
   fetchStravaSummaryUncached,
   ["strava-summary"],
-  { revalidate: 3600, tags: ["strava"] },
+  { revalidate: 300, tags: ["strava"] },
 );

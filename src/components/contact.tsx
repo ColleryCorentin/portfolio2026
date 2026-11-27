@@ -20,8 +20,9 @@ export function Contact() {
         Discutons de votre projet
       </h2>
       <p className="mt-4 max-w-md text-muted-foreground">
-        Actuellement disponible pour de nouvelles opportunités. N&apos;hésitez
-        pas à me contacter, je réponds rapidement.
+        Actuellement disponible pour de nouvelles opportunités. Je suis prêt à
+        vous rencontrer pour échanger sur les projets que nous pourrions
+        réaliser ensemble.
       </p>
 
       <div className="mt-8 flex flex-wrap gap-3">

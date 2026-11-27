@@ -138,12 +138,13 @@ export const hobbies = {
 
 export const projects = [
   {
-    title: "Nom du projet 1",
+    picture: "/images/project1.png",
+    title: "Denouart",
     description:
-      "Courte description du projet : le problème résolu, la stack utilisée et le résultat obtenu.",
-    tags: ["Next.js", "TypeScript", "PostgreSQL"],
-    liveUrl: "#",
-    repoUrl: "#",
+        "Site vitrine statique pour la peintre Lucile Denoual, refait d’un fichier HTML unique vers Next.js 16, TypeScript et Tailwind 4. Résultat : un site responsive avec galerie, lightbox, atelier et contact, qui se met à jour depuis un seul fichier de données et s’héberge gratuitement.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://denouart.vercel.app/",
+    repoUrl: "https://github.com/ColleryCorentin/denouart",
   },
   {
     title: "Nom du projet 2",
