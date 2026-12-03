@@ -12,7 +12,7 @@ export function About() {
       <div className="mt-8 grid gap-10 sm:grid-cols-3">
         <div className="relative aspect-square w-full overflow-hidden rounded-2xl sm:order-last sm:col-span-1">
           <Image
-            src="/about.jpeg"
+            src="/corentincv.png"
             alt="À propos"
             fill
             sizes="(min-width: 640px) 33vw, 100vw"
